@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="figures/icon.svg" type="image/x-icon" />
+    <script src="script.js" defer></script>
+    <title>BMI calculator</title>
+  </head>
+  <body>
+    <div id="wrapper">
+      <h1>BMI calculator</h1>
+      <label for="height">Please, enter your height</label>
+      <input id="height" name="height" />
+      <select name="hunits" id="height-units">
+        <option value="cm">cm</option>
+        <option value="m">m</option>
+        <option value="in">in"</option>
+        <option value="ftin">ft'in"</option>
+      </select>
+
+      <label for="weight">Please, enter your weight</label>
+      <input type="number" id="weight" name="weight" />
+      <select name="wunits" id="weight-units">
+        <option value="kg">kg</option>
+        <option value="lb">lb</option>
+        <option value="st">st</option>
+      </select>
+
+      <button id="calc">Tell My BMI</button>
+      <h2 id="score--announcement"></h2>
+      <p id="score"></p>
+    </div>
+  </body>
+</html>

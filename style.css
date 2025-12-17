@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+  --purple: #6c5ce7;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: white;
+}
+
+#wrapper {
+  background-color: rgba(207, 100, 193, 0.445);
+  margin: 5vh auto auto 5vw;
+  padding: 1%;
+  width: 50%;
+}
+
+h1 {
+  text-align: center;
+  color: var(--purple);
+}
+
+label {
+  display: block;
+}
+
+select + label {
+  margin-top: 2%;
+}
+
+h2 {
+  text-align: center;
+  margin: 2%;
+}
+
+p {
+  text-align: center;
+  font-size: 3rem;
+  margin: 2%;
+  color: var(--purple);
+}
+
+button {
+  margin-top: 20px;
+  display: block;
+  background: #6c5ce7;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
